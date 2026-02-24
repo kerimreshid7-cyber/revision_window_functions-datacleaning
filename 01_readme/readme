@@ -1,0 +1,72 @@
+SQL Data Analysis Project — Windows Functions & Data Cleaning
+
+Overview
+
+  This project focuses on practicing and applying important SQL concepts used in real-world data analysis. The main goal is to strengthen understanding of window functions, data cleaning, and related topics by working on practical scenarios that simulate company-level tasks.
+The project includes data preparation, transformation, and analytical queries to extract meaningful insights from structured datasets.
+Objectives
+Revise and apply SQL concepts from beginner to intermediate level
+Practice Window Functions (WF) for analytical reporting
+Perform data cleaning and preprocessing
+Improve query efficiency and logical thinking
+Simulate real business data analysis workflows
+Concepts Covered
+  1. Data Cleaning
+Data cleaning was performed to ensure consistency and reliability before analysis.
+asks included:
+Handling missing values (NULLs)
+Removing duplicates
+Standardizing text values
+Fixing inconsistent formats
+Converting data types where necessary
+Filtering invalid or incorrect records
+  2. Window Functions
+Window functions were used to perform advanced analysis without grouping rows into single outputs.
+Functions practiced:
+ROW_NUMBER() → Ranking rows uniquely
+RANK() and DENSE_RANK() → Handling ranking with tie
+LAG() and LEAD() → Accessing previous and next records
+SUM() OVER() → Running totals
+AVG() OVER() → Moving averages
+Partitioning with PARTITION BY
+Ordering within windows using ORDER BY
+These functions help analyze trends, comparisons, and patterns across datasets.
+  3. Analytical Queries Between Topics
+Some tasks combined multiple concepts together:
+Window functions with joins
+Aggregations after cleaning
+Conditional logic using CASE
+Date-based analysis
+Filtering analytical results with subqueries
+Tools Used
+PostgreSQL
+SQL queries
+TablePlus (database GUI)
+         Project Structure
+revision_window_functions-datacleaning/
+   readme/ readme
+   sql/
+        create_table.sql
+        insert_into_tables.sql
+    03_window_functions/
+        reallife_business_que_withtheir_query.sql
+    04_data_cleaning/
+        reallife_business_que_withtheir_query.sql
+    05_screanshots/
+
+    Key Learning Outcomes
+By completing this project:
+Improved understanding of SQL analytical capabilities
+Gained confidence in window functions
+Learned practical data cleaning techniques
+Developed problem-solving skills for real datasets
+Strengthened readiness for Business Intelligence tasks
+Future Improvements
+Add visualization using BI tools
+Optimize queries using indexes
+Expand dataset complexity
+Include performance analysis.
+
+   Author
+kerim aspring to bocome bi anlysis 
+project for practicing postgresql concepts in preparation for data analysis and Business Intelligence roles.
